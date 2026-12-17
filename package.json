@@ -1,0 +1,22 @@
+{
+  "name": "vyron-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VYRON licence server + Discord bot",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --no-warnings index.js",
+    "register-commands": "node --no-warnings src/register.js",
+    "gen-signing-key": "node --no-warnings src/genkey.js",
+    "test": "node --no-warnings test/run.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0"
+  }
+}
